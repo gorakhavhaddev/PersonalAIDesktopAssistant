@@ -1,0 +1,2 @@
+# PersonalAIDesktopAssistant
+MSCIT Project
