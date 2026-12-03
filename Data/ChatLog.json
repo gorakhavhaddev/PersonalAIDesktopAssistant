@@ -1,0 +1,86 @@
+[
+  {
+    "role": "user",
+    "content": "hello",
+    "intent": "general",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "assistant",
+    "content": "Hello User! How can I assist you today?",
+    "intent": "general",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "user",
+    "content": "what time is it",
+    "intent": "time_date",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "assistant",
+    "content": "It is 09:56 PM on Thursday, December 03, 2026.",
+    "intent": "time_date",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "user",
+    "content": "recommend study music",
+    "intent": "song_recommend",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "assistant",
+    "content": "Here are my top song recommendations (study):\n1. Weightless — Marconi Union [Ambient | English]\n   Why: Designed to lower stress and promote calm focus.\n   Listen: https://www.youtube.com/results?search_query=Weightless+Marconi+Union+official+audio\n2. River Flows in You — Yiruma [Instrumental | Instrumental]\n   Why: Gentle piano melody ideal for studying or unwinding.\n   Listen: https://www.youtube.com/results?search_query=River+Flows+in+You+Yiruma+official+audio\n3. Lofi Hip Hop Radio - Chill Beats — Lofi Girl [Lo-Fi | Instrumental]\n   Why: Steady, lyric-free beats great for deep work.\n   Listen: https://www.youtube.com/results?search_query=Lofi+Hip+Hop+Radio+-+Chill+Beats+Lofi+Girl+official+audio\n\nTip: Say 'play <song name>' to open it directly on YouTube.",
+    "intent": "song_recommend",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "user",
+    "content": "exit",
+    "intent": "exit",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "assistant",
+    "content": "Goodbye User! Closing Nova.",
+    "intent": "exit",
+    "timestamp": "2026-12-03T21:56:04"
+  },
+  {
+    "role": "user",
+    "content": "Pyrosaurus. Hello. My name is Gora. Hello. Hello.",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:00"
+  },
+  {
+    "role": "assistant",
+    "content": "I heard: 'Pyrosaurus. Hello. My name is Gora. Hello. Hello.'. Right now I am running in offline/local NLU mode without an external LLM API key configured in .env. You can ask me for the time, Wikipedia topics, web searches, weather, song recommendations, desktop automation, or add a GROQ_API_KEY / GEMINI_API_KEY / OPENAI_API_KEY in .env for full generative dialogue.",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:00"
+  },
+  {
+    "role": "user",
+    "content": "Hello, my name is Subway Bopalwe.",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:13"
+  },
+  {
+    "role": "assistant",
+    "content": "I heard: 'Hello, my name is Subway Bopalwe.'. Right now I am running in offline/local NLU mode without an external LLM API key configured in .env. You can ask me for the time, Wikipedia topics, web searches, weather, song recommendations, desktop automation, or add a GROQ_API_KEY / GEMINI_API_KEY / OPENAI_API_KEY in .env for full generative dialogue.",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:13"
+  },
+  {
+    "role": "user",
+    "content": "Tell me a joke",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:30"
+  },
+  {
+    "role": "assistant",
+    "content": "The box said: 'install on Windows 95, NT 4.0 or better'. So I installed it on Linux.",
+    "intent": "general",
+    "timestamp": "2026-12-03T22:00:30"
+  }
+]

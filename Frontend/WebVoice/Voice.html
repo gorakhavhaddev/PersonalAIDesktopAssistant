@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Personal AI Desktop Assistant — Web Voice Companion</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="orb" id="voiceOrb"></div>
+        <div>
+          <h1 id="assistantTitle">Nova — AI Voice Companion</h1>
+          <p class="subtitle">Web Speech API &bull; Real-Time Backend Bridge</p>
+        </div>
+      </div>
+      <span class="status-pill" id="statusPill">Available...</span>
+    </header>
+
+    <main class="chat-card">
+      <div id="transcriptLog" class="chat-log"></div>
+
+      <div class="controls">
+        <button id="micBtn" class="btn btn-primary" type="button">
+          Start Voice Listening
+        </button>
+        <input
+          id="textInput"
+          type="text"
+          placeholder="Or type a command (e.g. 'recommend study music', 'who is Nikola Tesla')..."
+          autocomplete="off"
+        />
+        <button id="sendBtn" class="btn btn-secondary" type="button">Send</button>
+        <label class="tts-toggle">
+          <input type="checkbox" id="browserTtsToggle" checked />
+          Speak Reply
+        </label>
+      </div>
+    </main>
+
+    <footer class="quick-chips">
+      <button class="chip" data-cmd="What time is it?">Current Time</button>
+      <button class="chip" data-cmd="Tell me about artificial intelligence">Wikipedia AI</button>
+      <button class="chip" data-cmd="Recommend happy songs">Song Recommender</button>
+      <button class="chip" data-cmd="Check system status">System Status</button>
+      <button class="chip" data-cmd="What is the weather today?">Weather</button>
+    </footer>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

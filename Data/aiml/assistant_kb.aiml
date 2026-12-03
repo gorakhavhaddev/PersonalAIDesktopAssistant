@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<aiml version="1.0.1">
+  <category>
+    <pattern>HELLO</pattern>
+    <template>
+      <random>
+        <li>Hello <get name="username"/>! How can I assist you today?</li>
+        <li>Hi <get name="username"/>! I am <get name="botname"/>, ready to help.</li>
+        <li>Greetings! Ask me a question, request a song, or give me a desktop command.</li>
+      </random>
+    </template>
+  </category>
+
+  <category>
+    <pattern>HI</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>HEY</pattern>
+    <template><srai>HELLO</srai></template>
+  </category>
+
+  <category>
+    <pattern>GOOD MORNING</pattern>
+    <template>Good morning <get name="username"/>! Wishing you a productive day ahead.</template>
+  </category>
+
+  <category>
+    <pattern>GOOD AFTERNOON</pattern>
+    <template>Good afternoon <get name="username"/>! What can I help you with?</template>
+  </category>
+
+  <category>
+    <pattern>GOOD EVENING</pattern>
+    <template>Good evening <get name="username"/>! How can I assist you tonight?</template>
+  </category>
+
+  <category>
+    <pattern>WHO ARE YOU</pattern>
+    <template>I am <get name="botname"/>, your Personal AI Desktop Assistant built with Python, PyQt5, AIML, NLU, and voice technologies.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS YOUR NAME</pattern>
+    <template><srai>WHO ARE YOU</srai></template>
+  </category>
+
+  <category>
+    <pattern>MY NAME IS *</pattern>
+    <template>Nice to meet you, <set name="username"><star/></set>! I will remember your name during this session.</template>
+  </category>
+
+  <category>
+    <pattern>WHAT IS MY NAME</pattern>
+    <template>Your name is <get name="username"/>.</template>
+  </category>
+
+  <category>
+    <pattern>HOW ARE YOU</pattern>
+    <template>
+      <random>
+        <li>I am functioning smoothly and ready to help you!</li>
+        <li>All systems are operational. How can I assist you?</li>
+      </random>
+    </template>
+  </category>
+
+  <category>
+    <pattern>WHAT CAN YOU DO</pattern>
+    <template>I can answer questions, search Wikipedia and the web, tell the time and date, check weather, recommend songs by mood or genre, generate AI artwork, open desktop apps or websites, take screenshots, and speak responses aloud.</template>
+  </category>
+
+  <category>
+    <pattern>HELP</pattern>
+    <template><srai>WHAT CAN YOU DO</srai></template>
+  </category>
+
+  <category>
+    <pattern>THANK YOU</pattern>
+    <template>
+      <random>
+        <li>You are welcome!</li>
+        <li>Glad I could help!</li>
+        <li>Anytime, <get name="username"/>!</li>
+      </random>
+    </template>
+  </category>
+
+  <category>
+    <pattern>THANKS</pattern>
+    <template><srai>THANK YOU</srai></template>
+  </category>
+
+  <category>
+    <pattern>TELL ME ABOUT *</pattern>
+    <template>Let me look up <star/> for you using my knowledge and search modules.</template>
+  </category>
+
+  <category>
+    <pattern>I FEEL *</pattern>
+    <template>Thank you for sharing that you feel <star/>. Would you like me to recommend some music or help you relax?</template>
+  </category>
+
+  <category>
+    <pattern>GOODBYE</pattern>
+    <template>Goodbye <get name="username"/>! Have a great day ahead.</template>
+  </category>
+
+  <category>
+    <pattern>BYE</pattern>
+    <template><srai>GOODBYE</srai></template>
+  </category>
+</aiml>

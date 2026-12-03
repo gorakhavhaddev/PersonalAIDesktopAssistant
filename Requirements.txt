@@ -1,0 +1,29 @@
+# Core Desktop GUI
+PyQt5>=5.15.10
+
+# Speech Recognition & Text-to-Speech
+SpeechRecognition>=3.10.4
+pyttsx3>=2.90
+gTTS>=2.5.1
+pygame>=2.6.0
+
+# Natural Language Processing & Intent Classification
+scikit-learn>=1.4.0
+nltk>=3.8.1
+
+# Web, Search & Knowledge Retrieval
+requests>=2.31.0
+beautifulsoup4>=4.12.3
+wikipedia>=1.4.0
+duckduckgo-search>=6.0.0
+
+# Browser & OS Automation
+selenium>=4.20.0
+webdriver-manager>=4.0.1
+psutil>=5.9.8
+pywhatkit>=5.4
+
+# Utilities & Image Handling
+python-dotenv>=1.0.1
+Pillow>=10.3.0
+pyjokes>=0.6.0
